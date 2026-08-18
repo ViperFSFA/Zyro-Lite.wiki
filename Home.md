@@ -20,6 +20,6 @@
 ---
 
 ## 🔗 Quick Links
-- **Online Web Flasher**: [viperfsfa.com/firmware](https://viperfsfa.com/firmware)
+- **Online Web Flasher**: [viperfsfa.com/firmware](https://viperfsfa.com)
 - **Releases & Binaries**: [GitHub Releases](https://github.com/ViperFSFA/Zyro-Lite/releases)
 - **Official Website**: [viperfsfa.com](https://viperfsfa.com)
