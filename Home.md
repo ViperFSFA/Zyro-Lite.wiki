@@ -16,10 +16,6 @@
 ## 📚 Wiki Navigation
 
 1. [[Flashing and Installation]] — How to flash via Web Flasher or `esptool.py` CLI.
-2. [[Hardware and Pinout]] — Hardware specifications, pin assignments, and expansion headers.
-3. [[Built-in Applications]] — Comprehensive guide to all 10 built-in applications.
-4. [[Zyro-SDK App Development]] — How to build and run your own sandboxed `.zApp` apps.
-5. [[Troubleshooting and FAQ]] — Common issues, recovery procedures, and tips.
 
 ---
 
